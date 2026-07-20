@@ -4,7 +4,7 @@
 - [[Quickstart|Home]]
 - [[_Template|Vorlage für neue Seiten]]
 
-### 2. Projekte (2 Std.)
+
 ### 2. Projekte (2 Std.)
 - [[QGIS-4-2-Migrations-Check|QGIS 4.2 Migrations-Ampel]]
 - [[Automatisierte Geo‐Pipelines: Daten‐Import mit Python & PostGIS]]
