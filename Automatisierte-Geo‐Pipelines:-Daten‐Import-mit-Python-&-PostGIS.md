@@ -1,3 +1,4 @@
+```markdown
 # Automatisierte Geo-Pipelines: Daten-Import mit Python & PostGIS
 
 ## 🎯 Ziel
@@ -25,20 +26,26 @@ engine = create_engine('postgresql://user:pass@localhost:5432/gis_db')
 gdf.to_postgis('flaeche_entsiegelung', engine, if_exists='replace')
 print("Daten erfolgreich in die DB geladen!")
 
-Skript ausführen: Führe das Skript im Terminal aus, um die Daten in die Datenbank zu schreiben.
+```
 
-🔍 Troubleshooting
-Problem: ModuleNotFoundError: No module named 'geopandas'
+3. **Skript ausführen:** Führe das Skript im Terminal aus, um die Daten in die Datenbank zu schreiben.
 
-Lösung: Installiere die fehlenden Pakete via pip install geopandas sqlalchemy psycopg2-binary.
+## 🔍 Troubleshooting
 
-Problem: Verbindung zur Datenbank verweigert (Connection refused).
+* **Problem:** `ModuleNotFoundError: No module named 'geopandas'`
+* **Lösung:** Installiere die fehlenden Pakete via `pip install geopandas sqlalchemy psycopg2-binary`.
 
-Lösung: Prüfe, ob der Docker-Container mit PostGIS läuft (Port 5432 aktiv?).
 
-💡 Weiterführende Links
-[GeoPandas Dokumentation](https://geopandas.org/)
+* **Problem:** Verbindung zur Datenbank verweigert (`Connection refused`).
+* **Lösung:** Prüfe, ob der Docker-Container mit PostGIS läuft (Port 5432 aktiv?).
 
-[SQLAlchemy Core Dokumentation](https://docs.sqlalchemy.org/)
 
-Dieser Beitrag basiert auf dem FOSSGIS-Student-Warmup Standard.
+
+## 💡 Weiterführende Links
+
+* [[GeoPandas Dokumentation](https://geopandas.org/)](https://geopandas.org/)
+* [[SQLAlchemy Core Dokumentation](https://docs.sqlalchemy.org/)](https://docs.sqlalchemy.org/)
+
+
+
+*Dieser Beitrag basiert auf dem FOSSGIS-Student-Warmup Standard.*
