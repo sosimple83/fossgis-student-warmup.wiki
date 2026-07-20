@@ -7,7 +7,7 @@
 ### 2. Projekte (2 Std.)
 ### 2. Projekte (2 Std.)
 - [[QGIS-4-2-Migrations-Check|QGIS 4.2 Migrations-Ampel]]
-- [[Automatisierte-Geo-Pipelines|Automatisierte Geo-Pipelines: Python & PostGIS]]
+- [[Automatisierte Geo‐Pipelines: Daten‐Import mit Python & PostGIS]]
 
 ### 3. Troubleshooting
 - [[Docker-Probleme|Docker-Container starten]]
