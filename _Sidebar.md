@@ -11,6 +11,6 @@
 
 ### 3. Troubleshooting
 - [[Docker-Probleme|Docker-Container starten]]
-
+- [[Problem: Die Darstellung in QGIS dauert Minuten oder die SQL‐Abfrage ist quälend langsam.]]
 ---
 *Tobey GIS & FOSSGIS Community*
