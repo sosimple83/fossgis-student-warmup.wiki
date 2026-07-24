@@ -23,7 +23,6 @@ Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-
 > 💡 **Tipp für das Vernetzungstreffen (02.09.):** Klicke oben auf **„New Page“**, nutze das `_Template` und trage deinen Beitrag in die Sidebar ein!
 
 ---
-*(Tobey GIS & FOSSGIS Community)*
 ## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
 1. **PostGIS für Einsteiger** (`ST_Buffer`, `ST_Intersection`, Räumliche Joins)
