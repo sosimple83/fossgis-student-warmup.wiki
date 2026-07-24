@@ -2,7 +2,7 @@
 
 - [[|Home]]
 ### 1. Quick Start (5 Min.)
-- [[_Quick|Vorlage für neue Seiten]]
+- [[_Quickpage |Vorlage für neue Seiten]]
 ### 2. Schnipsel teilen (30–60 Min)
 - [[_Template|Vorlage für neue Seiten]]
 
