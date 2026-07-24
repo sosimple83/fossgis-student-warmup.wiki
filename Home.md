@@ -9,9 +9,6 @@ Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie 
 
 Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-Source-Stack (PostGIS, QGIS, Python) im Rahmen des #hack4GDI_DE 2026.
 
-# FOSSGIS Student Warm-up 🚀
-
-Starthilfe für den Umstieg auf den Open-Source-Stack (PostGIS, QGIS, Python) für den [#hack4GDI_DE 2026](https://github.com/sosimple83/fossgis-student-warmup).
 
 ---
 
