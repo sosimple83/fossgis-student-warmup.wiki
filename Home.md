@@ -5,17 +5,40 @@ Hier sammeln wir mundgerechte Tutorials für Studierende, um den Umstieg von pro
 **🤝 Wie du dieses Wiki mit Inhalt füllst (Mitwirkenden-Leitfaden)**
 Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie viel Zeit du einplanen musst? Wir arbeiten mit drei klaren Modellen – wähle einfach die Stufe, die zu deinem Zeitbudget passt:
 
-****Stufe 1: Der Quickstart (ca. 5–10 Minuten Aufwand)****
+**Stufe 1: 5 bis 10 Minuten (Der Quickstart & Check)**
+Was der Mitwirkende genau tut:
 
-Was du tust: Du nutzt den bestehenden Quickstart-Guide, startest das Docker-Setup auf deinem Rechner und prüfst, ob alles reibungslos läuft. Es ist kein eigener Schreibaufwand nötig.
+Er öffnet das Wiki und klickt auf die Rubrik Quick Start.
 
-****Stufe 2: Eine „Recipe-Card“ / Code-Schnipsel (ca. 30–60 Minuten Arbeitsaufwand)****
+Er kopiert sich den Befehl (z. B. das Docker-Setup) auf seinen Rechner und testet, ob die lokale Umgebung bei ihm fehlerfrei startet.
 
-Was du tust: Du hast ein kleines Problem gelöst (z. B. einen PostGIS-Befehl zur Performance oder ein kurzes Python-Skript) und verfasst daraus im Wiki-Template eine kurze, funktionierende Anleitung für die anderen.
+Optional: Wenn er einen kleinen Tipp hat, korrigiert er einen Tippfehler (Typos) direkt im Text.
 
-****Stufe 3: Ein eigenes Mini-Projekt vorstellen (ca. 2 Stunden Arbeitsaufwand)****
+Ziel für den Mitwirkenden: Ein schneller, reibungsloser Einstieg ohne Programmieraufwand, um zu sehen, dass das System lebt.
 
-Was du tust: Du bereitest ein eigenes Mini-Projekt oder eine Automatisierung komplett auf, strukturierst den Ablauf und dokumentierst es verständlich für die Community.
+**🛠️ Stufe 2: 30 bis 60 Minuten (Der Recipe-Maker / Code-Schnipsel)**
+Was der Mitwirkende genau tut:
+
+Er wählt ein konkretes, kleines Problem aus seinem Arbeitsalltag, das er gelöst hat (z. B. „Wie importiere ich ein GeoPackage per Python nach PostGIS?“ oder „Wie setze ich einen Spatial Index bei langsamen Abfragen?“).
+
+Er nimmt unsere vorgefertigte Vorlage (_Template).
+
+Er schreibt eine kurze, knackige Anleitung (Zutaten, 3 Schritte, 1 Fehlerbehebung) und fügt einen funktionierenden Code-Schnipsel ein.
+
+Er legt die Seite an und verlinkt sie in der Sidebar.
+
+Ziel für den Mitwirkenden: Er teilt einen nützlichen „Copy-Paste-Workaround“, der anderen stundenlanges Suchen erspart.
+
+**🚀 Stufe 3: ca. 2 Stunden (Der Projekt-Showcase / Best Practice)**
+Was der Mitwirkende genau tut:
+
+Er stellt ein kompletteres Mini-Projekt vor (z. B. einen kleinen n8n-Workflow, eine QGIS-Migrationstest-Umgebung oder eine automatisierte Daten-Pipeline).
+
+Er strukturiert den Beitrag nach unserem Standard (Ziel, Voraussetzungen, vollständiger Ablauf, Troubleshooting).
+
+Er testet die Anleitung einmal komplett durch, damit andere sie zu 100 % nachbauen können.
+
+Ziel für den Mitwirkenden: Sich als Experte für ein bestimmtes Thema in der Community zu positionieren und ein echtes „Flaggschiff-Projekt“ im Wiki zu hinterlassen.
 
 ## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
