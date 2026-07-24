@@ -9,19 +9,30 @@ Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie 
 
 Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-Source-Stack (PostGIS, QGIS, Python) im Rahmen des #hack4GDI_DE 2026.
 
+# FOSSGIS Student Warm-up 🚀
+
+Starthilfe für den Umstieg auf den Open-Source-Stack (PostGIS, QGIS, Python) für den [#hack4GDI_DE 2026](https://github.com/sosimple83/fossgis-student-warmup).
+
 ---
 
 ## 🛠️ Mitmachen in 3 Schritten (Wähle dein Zeit-Modell)
 
-| Stufe & Aufwand | Was du tust (Beispiel) | Wo es landet |
+| Aufwand | Was du tust | Verlinkung / Ziel |
 | :--- | :--- | :--- |
-| **Stufe 1** <br> *(5–10 Min)* | **Quickstart testen:** Docker-Setup auf dem Laptop starten oder Tippfehler im Text korrigieren. | Quick-Start |
-| **Stufe 2** <br> *(30–60 Min)* | **Schnipsel teilen:** Eine *Recipe-Card* schreiben (z. B. PostGIS-Index `CREATE INDEX` für schnelle Abfragen). | PostGIS / Python |
-| **Stufe 3** <br> *(ca. 2 Std)* | **Mini-Projekt zeigen:** Eine eigene Daten-Pipeline oder QGIS-Migration komplett dokumentieren. | Projekte |
+| **5–10 Min** | **Quickstart testen:** Docker-Setup lokal starten oder Typos korrigieren. | [Quickstart](#) |
+| **30–60 Min** | **Schnipsel teilen:** Eine kurze *Recipe-Card* schreiben (z. B. PostGIS-Index). | Nutze das [_Template](https://github.com/sosimple83/fossgis-student-warmup/wiki/Vorlage-f%C3%BCr-neue-Seiten) |
+| **ca. 2 Std** | **Mini-Projekt zeigen:** Eine komplette Daten-Pipeline dokumentieren. | [Geo-Pipelines](https://github.com/sosimple83/fossgis-student-warmup/wiki/Automatisierte-Geo%E2%80%90Pipelines%3A-Daten%E2%80%90Import-mit-Python-%26-PostGIS) |
 
-> 💡 **Tipp fürs Vernetzungstreffen (02.09.):** Klicke oben auf **„New Page“**, nutze unser `_Template` und trage deinen Beitrag in der Sidebar ein!
+> 💡 **Tipp für das Vernetzungstreffen (02.09.):** Klicke oben auf **„New Page“**, nutze das `_Template` und trage deinen Beitrag in die Sidebar ein!
 
 ---
+
+## 📖 Inhaltsverzeichnis
+1. **PostGIS für Einsteiger** (`ST_Buffer`, `ST_Intersection`, Joins)
+2. **QGIS & PostGIS** (Verbindung zu `localhost`, Datenbank-Manager)
+3. **Python & GeoPandas** (WFS-Streaming, DataFrames)
+
+*(Tobey GIS & FOSSGIS Community)*
 
 ## 📖 Inhaltsverzeichnis
 
