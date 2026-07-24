@@ -2,6 +2,21 @@
 
 Hier sammeln wir mundgerechte Tutorials für Studierende, um den Umstieg von proprietären Systemen auf den Open-Source-Stack zu erleichtern.
 
+🤝 Wie du dieses Wiki mit Inhalt füllst (Mitwirkenden-Leitfaden)
+Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie viel Zeit du einplanen musst? Wir arbeiten mit drei klaren Modellen – wähle einfach die Stufe, die zu deinem Zeitbudget passt:
+
+Stufe 1: Der Quickstart (ca. 5–10 Minuten Aufwand)
+
+Was du tust: Du nutzt den bestehenden Quickstart-Guide, startest das Docker-Setup auf deinem Rechner und prüfst, ob alles reibungslos läuft. Es ist kein eigener Schreibaufwand nötig.
+
+Stufe 2: Eine „Recipe-Card“ / Code-Schnipsel (ca. 30–60 Minuten Arbeitsaufwand)
+
+Was du tust: Du hast ein kleines Problem gelöst (z. B. einen PostGIS-Befehl zur Performance oder ein kurzes Python-Skript) und verfasst daraus im Wiki-Template eine kurze, funktionierende Anleitung für die anderen.
+
+Stufe 3: Ein eigenes Mini-Projekt vorstellen (ca. 2 Stunden Arbeitsaufwand)
+
+Was du tust: Du bereitest ein eigenes Mini-Projekt oder eine Automatisierung komplett auf, strukturierst den Ablauf und dokumentierst es verständlich für die Community.
+
 ## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
 ### 1. 🦫 PostGIS für Einsteiger
