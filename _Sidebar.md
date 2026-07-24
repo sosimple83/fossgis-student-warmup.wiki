@@ -1,7 +1,9 @@
 ## 🚀 Navigation
 
+- [[|Home]]
 ### 1. Quick Start (5 Min.)
-- [[Quickstart|Home]]
+- [[_Quick|Vorlage für neue Seiten]]
+### 1. Schnipsel teilen (30–60 Min)
 - [[_Template|Vorlage für neue Seiten]]
 
 
