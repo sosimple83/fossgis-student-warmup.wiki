@@ -23,22 +23,12 @@ Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-
 > 💡 **Tipp für das Vernetzungstreffen (02.09.):** Klicke oben auf **„New Page“**, nutze das `_Template` und trage deinen Beitrag in die Sidebar ein!
 
 ---
-
-## 📖 Inhaltsverzeichnis
-1. **PostGIS für Einsteiger** (`ST_Buffer`, `ST_Intersection`, Joins)
-2. **QGIS & PostGIS** (Verbindung zu `localhost`, Datenbank-Manager)
-3. **Python & GeoPandas** (WFS-Streaming, DataFrames)
-
 *(Tobey GIS & FOSSGIS Community)*
-
-## 📖 Inhaltsverzeichnis
+## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
 1. **PostGIS für Einsteiger** (`ST_Buffer`, `ST_Intersection`, Räumliche Joins)
 2. **QGIS & PostGIS-Anbindung** (Verbindung zu `localhost`, Datenbank-Manager)
 3. **Python & GeoPandas Quickstarts** (WFS-Streaming, DataFrames)
-
-*(Tobey GIS & FOSSGIS Community)*
-## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
 ### 1. 🦫 PostGIS für Einsteiger
 *Wie übersetzen wir klassische Geoprocessing-Tools in performante SQL-Abfragen?*
@@ -57,4 +47,4 @@ Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-
 * [Spatially Enabled DataFrames für Einsteiger](Python-GeoPandas-Einstieg)
 
 ---
-*Tipp fürs Vernetzungstreffen: Wähle einfach oben "New Page", erstelle eine der verlinkten Seiten und fülle sie mit deinem Lieblings-Code-Snippet!*
+Wähle einfach oben "New Page", erstelle eine der verlinkten Seiten und fülle sie mit deinem Lieblings-Code-Snippet!*
