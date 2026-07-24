@@ -6,39 +6,35 @@ Hier sammeln wir mundgerechte Tutorials für Studierende, um den Umstieg von pro
 Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie viel Zeit du einplanen musst? Wir arbeiten mit drei klaren Modellen – wähle einfach die Stufe, die zu deinem Zeitbudget passt:
 
 **Stufe 1: 5 bis 10 Minuten (Der Quickstart & Check)**
-Was der Mitwirkende genau tut:
+Konkretes Beispiel: * Der Mitwirkende öffnet die Quickstart-Seite im Wiki, kopiert sich den Befehl docker compose up -d in seine Konsole, lässt den PostGIS-Stack auf seinem Laptop hochfahren und sieht nach zwei Minuten die funktionierende Weboberfläche im Browser.
 
-Er öffnet das Wiki und klickt auf die Rubrik Quick Start.
+Oder: Er entdeckt im bestehenden Text einen Tippfehler im Dateipfad (/data_prep statt /data-prep) und korrigiert diesen direkt über den Bearbeiten-Button.
 
-Er kopiert sich den Befehl (z. B. das Docker-Setup) auf seinen Rechner und testet, ob die lokale Umgebung bei ihm fehlerfrei startet.
+**Stufe 2: 30 bis 60 Minuten (Der Recipe-Maker / Code-Schnipsel)**
+Konkretes Beispiel: * Der Mitwirkende erstellt eine neue Wiki-Seite zum Thema „Wie lege ich einen räumlichen Index in PostGIS an?“.
 
-Optional: Wenn er einen kleinen Tipp hat, korrigiert er einen Tippfehler (Typos) direkt im Text.
+Er nutzt das Template und schreibt:
 
-Ziel für den Mitwirkenden: Ein schneller, reibungsloser Einstieg ohne Programmieraufwand, um zu sehen, dass das System lebt.
+Ziel: Langsame Abfragen bei großen Geodaten-Tabellen beschleunigen.
 
-**🛠️ Stufe 2: 30 bis 60 Minuten (Der Recipe-Maker / Code-Schnipsel)**
-Was der Mitwirkende genau tut:
+Code-Schnipsel: CREATE INDEX idx_flurstuecke_geom ON flurstuecke USING GIST (geom);
 
-Er wählt ein konkretes, kleines Problem aus seinem Arbeitsalltag, das er gelöst hat (z. B. „Wie importiere ich ein GeoPackage per Python nach PostGIS?“ oder „Wie setze ich einen Spatial Index bei langsamen Abfragen?“).
+Fehlerbehebung: Hinweis, dass vorab das Koordinatensystem (SRID) überprüft werden muss.
 
-Er nimmt unsere vorgefertigte Vorlage (_Template).
+Er verlinkt die Seite in der Sidebar unter PostGIS für Einsteiger.
 
-Er schreibt eine kurze, knackige Anleitung (Zutaten, 3 Schritte, 1 Fehlerbehebung) und fügt einen funktionierenden Code-Schnipsel ein.
+****Stufe 3: ca. 2 Stunden (Der Projekt-Showcase / Best Practice)****
+Konkretes Beispiel: * Der Mitwirkende dokumentiert ein komplettes Mini-Projekt im Wiki: „Automatisierter Import von ALKIS-Geodaten via Python-Skript und GeoPandas nach PostGIS“.
 
-Er legt die Seite an und verlinkt sie in der Sidebar.
+Er baut eine vollständige Dokumentation auf:
 
-Ziel für den Mitwirkenden: Er teilt einen nützlichen „Copy-Paste-Workaround“, der anderen stundenlanges Suchen erspart.
+Voraussetzungen: Python 3.11, GeoPandas und aktive PostgreSQL/PostGIS-Verbindung.
 
-**🚀 Stufe 3: ca. 2 Stunden (Der Projekt-Showcase / Best Practice)**
-Was der Mitwirkende genau tut:
+Vollständiger Ablauf: Bereitstellung des Python-Skripts, das die NAS/XML-Daten einliest, in ein GeoDataFrame konvertiert und direkt per to_postgis() in die Datenbank schreibt.
 
-Er stellt ein kompletteres Mini-Projekt vor (z. B. einen kleinen n8n-Workflow, eine QGIS-Migrationstest-Umgebung oder eine automatisierte Daten-Pipeline).
+Troubleshooting: Behandlung von typischen Encoding-Fehlern (UTF-8 vs. ISO-8859-1) beim Einlesen deutscher Behördendaten.
 
-Er strukturiert den Beitrag nach unserem Standard (Ziel, Voraussetzungen, vollständiger Ablauf, Troubleshooting).
-
-Er testet die Anleitung einmal komplett durch, damit andere sie zu 100 % nachbauen können.
-
-Ziel für den Mitwirkenden: Sich als Experte für ein bestimmtes Thema in der Community zu positionieren und ein echtes „Flaggschiff-Projekt“ im Wiki zu hinterlassen.
+Er testet das Skript einmal von A bis Z durch, fügt Screenshots und den Code bei, sodass es jeder Teilnehmer fehlerfrei nachbauen kann.
 
 ## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
