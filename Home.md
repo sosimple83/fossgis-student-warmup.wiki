@@ -5,37 +5,31 @@ Hier sammeln wir mundgerechte Tutorials für Studierende, um den Umstieg von pro
 **🤝 Wie du dieses Wiki mit Inhalt füllst (Mitwirkenden-Leitfaden)**
 Du möchtest dieses Wiki mit eigenen Beiträgen befüllen und weißt nicht, wie viel Zeit du einplanen musst? Wir arbeiten mit drei klaren Modellen – wähle einfach die Stufe, die zu deinem Zeitbudget passt:
 
-**Stufe 1: 5 bis 10 Minuten (Der Quickstart & Check)**
-Konkretes Beispiel: * Der Mitwirkende öffnet die Quickstart-Seite im Wiki, kopiert sich den Befehl docker compose up -d in seine Konsole, lässt den PostGIS-Stack auf seinem Laptop hochfahren und sieht nach zwei Minuten die funktionierende Weboberfläche im Browser.
+# FOSSGIS Student Warm-up 🚀
 
-Oder: Er entdeckt im bestehenden Text einen Tippfehler im Dateipfad (/data_prep statt /data-prep) und korrigiert diesen direkt über den Bearbeiten-Button.
+Zentrale Starthilfe für Studierende & GIS-Einsteiger beim Umstieg auf den Open-Source-Stack (PostGIS, QGIS, Python) im Rahmen des #hack4GDI_DE 2026.
 
-**Stufe 2: 30 bis 60 Minuten (Der Recipe-Maker / Code-Schnipsel)**
-Konkretes Beispiel: * Der Mitwirkende erstellt eine neue Wiki-Seite zum Thema „Wie lege ich einen räumlichen Index in PostGIS an?“.
+---
 
-Er nutzt das Template und schreibt:
+## 🛠️ Mitmachen in 3 Schritten (Wähle dein Zeit-Modell)
 
-Ziel: Langsame Abfragen bei großen Geodaten-Tabellen beschleunigen.
+| Stufe & Aufwand | Was du tust (Beispiel) | Wo es landet |
+| :--- | :--- | :--- |
+| **Stufe 1** <br> *(5–10 Min)* | **Quickstart testen:** Docker-Setup auf dem Laptop starten oder Tippfehler im Text korrigieren. | Quick-Start |
+| **Stufe 2** <br> *(30–60 Min)* | **Schnipsel teilen:** Eine *Recipe-Card* schreiben (z. B. PostGIS-Index `CREATE INDEX` für schnelle Abfragen). | PostGIS / Python |
+| **Stufe 3** <br> *(ca. 2 Std)* | **Mini-Projekt zeigen:** Eine eigene Daten-Pipeline oder QGIS-Migration komplett dokumentieren. | Projekte |
 
-Code-Schnipsel: CREATE INDEX idx_flurstuecke_geom ON flurstuecke USING GIST (geom);
+> 💡 **Tipp fürs Vernetzungstreffen (02.09.):** Klicke oben auf **„New Page“**, nutze unser `_Template` und trage deinen Beitrag in der Sidebar ein!
 
-Fehlerbehebung: Hinweis, dass vorab das Koordinatensystem (SRID) überprüft werden muss.
+---
 
-Er verlinkt die Seite in der Sidebar unter PostGIS für Einsteiger.
+## 📖 Inhaltsverzeichnis
 
-****Stufe 3: ca. 2 Stunden (Der Projekt-Showcase / Best Practice)****
-Konkretes Beispiel: * Der Mitwirkende dokumentiert ein komplettes Mini-Projekt im Wiki: „Automatisierter Import von ALKIS-Geodaten via Python-Skript und GeoPandas nach PostGIS“.
+1. **PostGIS für Einsteiger** (`ST_Buffer`, `ST_Intersection`, Räumliche Joins)
+2. **QGIS & PostGIS-Anbindung** (Verbindung zu `localhost`, Datenbank-Manager)
+3. **Python & GeoPandas Quickstarts** (WFS-Streaming, DataFrames)
 
-Er baut eine vollständige Dokumentation auf:
-
-Voraussetzungen: Python 3.11, GeoPandas und aktive PostgreSQL/PostGIS-Verbindung.
-
-Vollständiger Ablauf: Bereitstellung des Python-Skripts, das die NAS/XML-Daten einliest, in ein GeoDataFrame konvertiert und direkt per to_postgis() in die Datenbank schreibt.
-
-Troubleshooting: Behandlung von typischen Encoding-Fehlern (UTF-8 vs. ISO-8859-1) beim Einlesen deutscher Behördendaten.
-
-Er testet das Skript einmal von A bis Z durch, fügt Screenshots und den Code bei, sodass es jeder Teilnehmer fehlerfrei nachbauen kann.
-
+*(Tobey GIS & FOSSGIS Community)*
 ## 📖 Inhaltsverzeichnis (Hier suchen wir euren Input!)
 
 ### 1. 🦫 PostGIS für Einsteiger
