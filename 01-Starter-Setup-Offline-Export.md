@@ -3,8 +3,8 @@
 Um unabhängig von Konferenz-WLAN und Server-Latenzen zu arbeiten, exportiert ihr zu Beginn eure Arbeitskopie als lokales GeoPackage.
 
 ### Klick-Anleitung:
-1. Öffnet `mainz_starter.qgz` (EPSG:25832) oder `berlin_fk_starter.qgz` (EPSG:25833) in **QGIS**.
-2. Rechtsklick auf den Layer `ALKIS Flurstücke` -> **Exportieren** -> **Objekte speichern als...**
+1. Öffnet `mainz_starter.qgz` (EPSG:25832) oder `berlin_fk_starter.qgz` (EPSG:25833) in **QGIS**. *(Daten liegen unter f"data/{stadt}/{stadt}.gpkg")*
+2. Rechtsklick auf den Layer `ALKIS Flurstücke` -> **Exportieren** -> **Objekte speichern als...** *(geeigneten Ordner auswählen)*
 3. Parameter wählen:
    - **Format:** `GeoPackage`
    - **Dateiname:** `data/work_data.gpkg`
