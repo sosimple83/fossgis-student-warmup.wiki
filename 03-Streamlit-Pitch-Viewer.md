@@ -3,7 +3,7 @@
 
 ### Seite 4: `03-Streamlit-Pitch-Viewer.md`
 
-```markdown
+
 # 📙 03. Streamlit Pitch-Viewer
 
 Nutzt das mitgelieferte Dashboard, um eure Ergebnisse interaktiv vor der Jury vorzuführen.
