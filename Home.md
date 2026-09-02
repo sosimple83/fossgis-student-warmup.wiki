@@ -13,12 +13,12 @@ Willkommen bei der Challenge 2 des Geodaten-Hackathons (#hack4GDI_DE). Diese Sei
 
 Alle Geodaten liegen bereinigt und georeferenziert im Ordner `/data` vor:
 
-| Datenpaket | Inhalt | Format / Pfad |
+| Datenpaket | Inhalt | Status / Pfad |
 | :--- | :--- | :--- |
-| **Flächenpotenzial** | ALKIS Flurstücke (Öffentliche Hand), OSM Graues Band (Parkplätze, Straßenraum), ISU5 Versiegelungsgrad | `data/mainz/` & `data/berlin_fk/` |
-| **Klimatologie** | LoD2 3D-Gebäude, geclippte Sentinel-2 (NDVI) & Landsat (LST) Raster | `data/raster/` |
-| **Soziales & Grün** | Zensus 100m-Gitter, Sozialindex (MSS/LOR), Parks > 2 ha | `data/` |
-| **Starter-Projekte** | Vorkonfigurierte QGIS-Projekte inkl. WMS-Basiskarten | `mainz_starter.qgz`, `berlin_fk_starter.qgz` |
+| **Flächenpotenzial & Parks** | ALKIS Flurstücke (Öffentliche Hand), OSM Graues Band (Parkplätze), Parks > 2 ha | `data/mainz/` & `data/berlin_fk/` (Offline GPKG) |
+| **Hintergrundkarten & Luftbilder** | Digitale Orthophotos (DOP) & TopPlusOpen Basiskarten | Per WMS eingebunden (siehe Setup-Anleitung) |
+| **Erweiterte Kriterien (Optional)** | Klimadaten (LST/NDVI) & Sozialstruktur | Werden im Hackathon-Verlauf / Folgetermin vertieft |
+| **Starter-Projekte** | Vorkonfigurierte QGIS-Projekte mit Layern & Symbolik | `mainz_starter.qgz`, `berlin_fk_starter.qgz` |
 
 ---
 
