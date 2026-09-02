@@ -1,9 +1,7 @@
 
----
 
 ### Seite 5: `04-Advanced-Track-Python-PostGIS.md`
 
-```markdown
 # 📕 04. Advanced Track (Python & PostGIS)
 
 Für Coder, automatisierte Pipelines und Abschlussarbeiten.
