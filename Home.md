@@ -42,12 +42,4 @@ Alle Geodaten liegen bereinigt, topologisch geprüft und georeferenziert im Ordn
 
 
 
-📚 Schritt-für-Schritt-Anleitungen
 
-[01-Starter-Setup-Offline-Export](https://www.google.com/search?q=01-Starter-Setup-Offline-Export&utm_source=gemini) – In 5 Minuten zur ausfallsicheren lokalen Arbeitskopie.
-
-[02-MCE-Filter-und-Verschneidungs-Spickzettel](https://www.google.com/search?q=02-MCE-Filter-und-Verschneidungs-Spickzettel&utm_source=gemini) – Syntax-Vorlagen für QGIS-Filter, Puffer, Feldrechner und Troubleshooting.
-
-[03-Streamlit-Pitch-Viewer](https://www.google.com/search?q=03-Streamlit-Pitch-Viewer&utm_source=gemini) – Ergebnisse in 3 Klicks interaktiv vor der Jury präsentieren.
-
-[04-Advanced-Track-Python-PostGIS](https://www.google.com/search?q=04-Advanced-Track-Python-PostGIS&utm_source=gemini) – Für Automatisierungen, PostGIS-Workflows und weiterführende Abschlussarbeiten.
