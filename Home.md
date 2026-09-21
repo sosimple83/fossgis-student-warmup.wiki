@@ -7,12 +7,12 @@ Willkommen bei der Challenge 2 des Geodaten-Hackathons (**#hack4GDI_DE**). In di
 ### 🚀 Schnellstart in 3 Schritten
 
 1. **Aufgabe & Story verstehen:**
-   Lest euch das kommunale Planungsmandat und die Leitfragen in [`docs/CHALLENGE_STORY.md`](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/CHALLENGE_STORY.md) durch.
+   Lest euch das kommunale Planungsmandat und die Leitfragen in [docs/CHALLENGE_STORY.md](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/CHALLENGE_STORY.md) durch.
 2. **Daten in QGIS laden & analysieren:**
    Öffnet das passende vorkonfigurierte QGIS-Projekt (`mainz_starter.qgz` oder `berlin_fk_starter.qgz`) oder zieht die GeoPackage-Dateien direkt per Drag & Drop in QGIS:
    * **Mainz:** `data/mainz/mainz_base.gpkg`
    * **Berlin FK:** `data/berlin_fk/berlin_fk_base.gpkg`
-   *(Den Klickpfad und fertige SQL-Filter findet ihr im [QGIS-Spickzettel](02-MCE-Filter-und-Verschneidungs-Spickzettel)).*
+   *(Den Klickpfad und fertige SQL-Filter findet ihr im [QGIS-Spickzettel](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/SPICKZETTEL_QGIS.md) .*
 3. **Dashboard für den Pitch starten:**
    ```bash
    pip install -r requirements.txt
