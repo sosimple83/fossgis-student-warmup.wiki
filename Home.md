@@ -6,23 +6,28 @@ Willkommen bei der Challenge 2 des Geodaten-Hackathons (**#hack4GDI_DE**). In di
 
 ### 🚀 Schnellstart in 3 Schritten
 
-1. **Aufgabe & Story verstehen:**
-   Lest euch das kommunale Planungsmandat und die Leitfragen in [docs/CHALLENGE_STORY.md](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/CHALLENGE_STORY.md) durch.
-2. **Daten in QGIS laden & analysieren:**
+
+1. **Aufgabe & Story verstehen:**  
+   Lest euch das kommunale Planungsmandat und die Leitfragen in [`docs/CHALLENGE_STORY.md`](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/CHALLENGE_STORY.md) durch.
+
+2. **Daten in QGIS laden & analysieren:**  
    Öffnet das passende vorkonfigurierte QGIS-Projekt (`mainz_starter.qgz` oder `berlin_fk_starter.qgz`) oder zieht die GeoPackage-Dateien direkt per Drag & Drop in QGIS:
-   * **Mainz:** `data/mainz/mainz_base.gpkg`
-   * **Berlin FK:** `data/berlin_fk/berlin_fk_base.gpkg`
-   *(Den Klickpfad und fertige SQL-Filter findet ihr im [QGIS-Spickzettel](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/SPICKZETTEL_QGIS.md) .*
-3. **Dashboard für den Pitch starten:**
+   - **Mainz:** `data/mainz/mainz_base.gpkg` (EPSG:25832)
+   - **Berlin FK:** `data/berlin_fk/berlin_fk_base.gpkg` (EPSG:25833)  
+   *(Den Klickpfad und fertige SQL-Filter findet ihr im [QGIS-Spickzettel](https://github.com/sosimple83/fossgis-student-warmup/blob/main/docs/SPICKZETTEL_QGIS.md)).*
+
+3. **Dashboard für den Pitch starten:**  
+   Richtet die Umgebung ein und startet die interaktive Präsentation der finalen `data/ergebnis.geojson`:
    ```bash
+   python -m venv .venv
+   # Windows:
+   .venv\Scripts\activate
+   # Linux / macOS:
+   source .venv/bin/activate
+
    pip install -r requirements.txt
    streamlit run app/app.py
 
-
-🎯 Ziel & Arbeitsweise
-80 % Standard-Track (Desktop-GIS): Multikriterielle Entscheidungsanalyse (MCE) in QGIS (oder ArcGIS Pro) mit den vorbereiteten Vektordaten. Filterung, Pufferung und Verschneidung bis zur Priorisierung.
-
-20 % Advanced-Track (Code & Automation): Eigene Python-Pipelines (geopandas), PostGIS-Queries oder visuelle Modellierung mit dem QGIS Graphical Modeler (.model3).
 
 Jury-Pitch: Interaktive Präsentation der finalen data/ergebnis.geojson über das integrierte Streamlit-Dashboard (kein Folien-Stress).
 
